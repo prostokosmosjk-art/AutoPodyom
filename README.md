@@ -6,11 +6,14 @@
 ![Android](https://img.shields.io/badge/Android-8.0%2B-2563eb)
 ![Разработчик](https://img.shields.io/badge/JKOnly-AutoPodyom-2563eb)
 
-## 📥 Скачать
+## 📥 Скачать АвтоПодъём 1.06
 
-Актуальная версия приложения: **1.06**.
+**[Скачать AutoPodyom_1.06.apk](https://raw.githubusercontent.com/prostokosmosjk-art/AutoPodyom/main/AutoPodyom_1.06.apk)**
 
-APK готовится к публикации в этом репозитории. После загрузки установочный файл `AutoPodyom_1.06.apk` будет доступен в [списке файлов](https://github.com/prostokosmosjk-art/AutoPodyom). 
+[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoPodyom/blob/main/AutoPodyom_1.06.apk)
+
+Актуальная версия: **1.06** · Android 8.0+ · Universal APK.
+
 
 ## Основные возможности
 
