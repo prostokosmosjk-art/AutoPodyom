@@ -8,7 +8,9 @@
 
 ## 📥 Скачать АвтоПодъём 1.06
 
-**[Скачать AutoPodyom_1.06.apk](https://raw.githubusercontent.com/prostokosmosjk-art/AutoPodyom/main/AutoPodyom_1.06.apk)**
+[![Скачивания релизов](https://img.shields.io/github/downloads/prostokosmosjk-art/AutoPodyom/total?label=Downloads&color=2563eb)](https://github.com/prostokosmosjk-art/AutoPodyom/releases)
+
+**[Скачать AutoPodyom_1.06.apk](https://github.com/prostokosmosjk-art/AutoPodyom/releases/download/v1.06/AutoPodyom_1.06.apk)**
 
 [Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoPodyom/blob/main/AutoPodyom_1.06.apk)
 
