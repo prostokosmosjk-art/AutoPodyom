@@ -21,7 +21,10 @@ jobs:
             echo "Release already exists; no changes made."
             exit 0
           fi
+          git init -q source
+          git -C source remote add origin "https://github.com/$GH_REPO.git"
+          git -C source fetch --quiet --depth=1 origin "$GITHUB_SHA"
           mkdir -p assets
-          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/AutoPodyom_1.06.apk?ref=$GITHUB_SHA" > assets/AutoPodyom_1.06.apk
+          git -C source show "FETCH_HEAD:AutoPodyom_1.06.apk" > assets/AutoPodyom_1.06.apk
           test "$(git hash-object assets/AutoPodyom_1.06.apk)" = d4d9abeaa882694211a4926fb5372ef297f5fb38
           gh release create v1.06 assets/AutoPodyom_1.06.apk --target "$GITHUB_SHA" --title "АвтоПодъём 1.06" --notes "Автономный будильник Android 8.0+ с многоэтапной интерактивной проверкой пробуждения и повторным контролем через 5 минут. Первая публичная версия. Разработчик: JKOnly." --latest
