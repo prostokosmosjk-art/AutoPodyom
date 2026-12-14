@@ -12,7 +12,7 @@
 
 **[Скачать AutoPodyom_1.06.apk](https://github.com/prostokosmosjk-art/AutoPodyom/releases/download/v1.06/AutoPodyom_1.06.apk)**
 
-[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoPodyom/blob/main/AutoPodyom_1.06.apk)
+[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoPodyom/releases/tag/v1.06)
 
 Актуальная версия: **1.06** · Android 8.0+ · Universal APK.
 
